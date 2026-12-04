@@ -16,11 +16,6 @@
 			path = App;
 			sourceTree = "<group>";
 		};
-		A32AF2A330C2EB4B00A6E21A /* Assets */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Assets;
-			sourceTree = "<group>";
-		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -37,7 +32,6 @@
 		A30478693032390900D2F737 = {
 			isa = PBXGroup;
 			children = (
-				A32AF2A330C2EB4B00A6E21A /* Assets */,
 				A32AF29E30C2EB4600A6E21A /* App */,
 				A30478733032390900D2F737 /* Products */,
 			);
@@ -68,7 +62,6 @@
 			);
 			fileSystemSynchronizedGroups = (
 				A32AF29E30C2EB4600A6E21A /* App */,
-				A32AF2A330C2EB4B00A6E21A /* Assets */,
 			);
 			name = HWHelper;
 			packageProductDependencies = (
