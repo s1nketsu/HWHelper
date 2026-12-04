@@ -1,16 +1,14 @@
-//
-//  Item.swift
-//  HWHelper
-//
-//  Created by Полищук Александр on 16.08.2026.
-//
-
 import Foundation
 import SwiftData
 
 @Model
 final class Item {
-    var timestamp: Date
+    
+    // MARK: - Properties
+    
+    private(set) var timestamp: Date
+    
+    // MARK: - Init
     
     init(timestamp: Date) {
         self.timestamp = timestamp
