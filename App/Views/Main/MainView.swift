@@ -33,6 +33,7 @@ private extension MainView {
                 }
                 .onDelete(perform: deleteItems)
             }
+            .navigationTitle("Главная")
             .toolbar {
                 ToolbarItem(placement: .navigationBarTrailing) {
                     EditButton()
