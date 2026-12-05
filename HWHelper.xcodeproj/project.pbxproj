@@ -10,10 +10,28 @@
 		A30478723032390900D2F737 /* HWHelper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HWHelper.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A305D77430C49FC4006B5233 /* Exceptions for "SupportingFiles" folder in "HWHelper" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"Launch Screen.storyboard",
+			);
+			target = A30478713032390900D2F737 /* HWHelper */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		A32AF29E30C2EB4600A6E21A /* App */ = {
+		A305D76430C49F78006B5233 /* App */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = App;
+			sourceTree = "<group>";
+		};
+		A305D77030C49F82006B5233 /* SupportingFiles */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A305D77430C49FC4006B5233 /* Exceptions for "SupportingFiles" folder in "HWHelper" target */,
+			);
+			path = SupportingFiles;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +50,8 @@
 		A30478693032390900D2F737 = {
 			isa = PBXGroup;
 			children = (
-				A32AF29E30C2EB4600A6E21A /* App */,
+				A305D76430C49F78006B5233 /* App */,
+				A305D77030C49F82006B5233 /* SupportingFiles */,
 				A30478733032390900D2F737 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -61,7 +80,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				A32AF29E30C2EB4600A6E21A /* App */,
+				A305D76430C49F78006B5233 /* App */,
 			);
 			name = HWHelper;
 			packageProductDependencies = (
@@ -261,6 +280,7 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -298,6 +318,7 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "Launch Screen";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
 				LD_RUNPATH_SEARCH_PATHS = (
